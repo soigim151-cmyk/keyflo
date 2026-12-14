@@ -359,7 +359,7 @@
   /* ── Story (highlight) viewer ── */
   const STORIES = {
     about:  { title: "ABOUT",  images: ["card"] },
-    scent:  { title: "SCENT",  images: ["assets/story-725.png", "assets/post-701.png"] },
+    scent:  { title: "SCENT",  images: ["assets/story-725.png"] },
     object: { title: "OBJECT", images: ["assets/post-720.png", "assets/post-717.png", "assets/post-700.png"] },
   };
   const DURATION = 4000;
