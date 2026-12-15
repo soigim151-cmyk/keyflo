@@ -11,6 +11,11 @@
   --u: calc(min(100vw, var(--page-max)) / 402);
   color-scheme: light;
 }
+/* Touch devices (iPad, phones): fill the whole screen width — no side borders. */
+@media (pointer: coarse) {
+  :root { --page-max: 100vw; }
+  body { background: #fff; }
+}
 
 * { box-sizing: border-box; }
 html, body { margin: 0; }
